@@ -6,8 +6,8 @@ Dos apps para Assetto Corsa (Custom Shaders Patch) de la liga SimProjectX y la a
 
 | App | Versión | Descarga |
 | --- | --- | --- |
-| **SPX Tandas** | 0.4.0 | [SPX_Tandas-0.4.0.zip](https://github.com/RicardoPV11/spx-apps/raw/main/SPX_Tandas-0.4.0.zip) |
-| **Neumáticos SPX** | 2.8 | [NeumaticosSPX-2.8.zip](https://github.com/RicardoPV11/spx-apps/raw/main/NeumaticosSPX-2.8.zip) |
+| **SPX Tandas** | 0.4.1 | [SPX_Tandas-0.4.1.zip](https://github.com/RicardoPV11/spx-apps/raw/main/SPX_Tandas-0.4.1.zip) |
+| **Neumáticos SPX** | 2.8.1 | [NeumaticosSPX-2.8.1.zip](https://github.com/RicardoPV11/spx-apps/raw/main/NeumaticosSPX-2.8.1.zip) |
 | **RBX** (Android) | 1.1 | [RBX-1.1.apk](https://github.com/RicardoPV11/spx-apps/raw/main/RBX-1.1.apk) |
 
 ## Para qué sirve cada una
