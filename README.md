@@ -6,14 +6,14 @@ Dos apps para Assetto Corsa (Custom Shaders Patch) de la liga SimProjectX y la a
 
 | App | Versión | Descarga |
 | --- | --- | --- |
-| **SPX Tandas** | 0.4.1 | [SPX_Tandas-0.4.1.zip](https://github.com/RicardoPV11/spx-apps/raw/main/SPX_Tandas-0.4.1.zip) |
-| **Neumáticos SPX** | 2.8.1 | [NeumaticosSPX-2.8.1.zip](https://github.com/RicardoPV11/spx-apps/raw/main/NeumaticosSPX-2.8.1.zip) |
+| **SPX Tandas** | 0.5.0 | [SPX_Tandas-0.5.0.zip](https://github.com/RicardoPV11/spx-apps/raw/main/SPX_Tandas-0.5.0.zip) |
+| **Neumáticos SPX** | 2.9.0 | [NeumaticosSPX-2.9.0.zip](https://github.com/RicardoPV11/spx-apps/raw/main/NeumaticosSPX-2.9.0.zip) |
 | **RBX** (Android) | 1.1 | [RBX-1.1.apk](https://github.com/RicardoPV11/spx-apps/raw/main/RBX-1.1.apk) |
 
 ## Para qué sirve cada una
 
-- **SPX Tandas** graba tus tandas mientras ruedas: tiempos, desgaste, gasolina y telemetría. Es lo que luego importas en la pestaña Tandas de la herramienta. Graba sola en las prácticas online; clasificación y carrera se activan en sus ajustes. La ventana se oculta en clasificación y en carrera (también se cambia ahí).
-- **Neumáticos SPX** es tu ingeniero en carrera: recibe el plan de la herramienta y te dice en el juego cuándo parar y qué neumático poner. El plan se pasa con «Cargar al overlay», en Resumen → Llevarlo al juego: con el juego abierto en el mismo PC, la app lo coge del portapapeles.
+- **SPX Tandas** graba tus tandas mientras ruedas: tiempos, desgaste, gasolina y telemetría. Es lo que luego importas en la pestaña Tandas de la herramienta. Graba sola en las prácticas online; clasificación y carrera se activan en sus ajustes. La ventana cambia sola: rodando enseña lo justo y, al parar en boxes, también el circuito y las tandas de hoy. Se oculta en clasificación y en carrera. Todo eso se cambia en los ajustes.
+- **Neumáticos SPX** es tu ingeniero en carrera: recibe el plan de la herramienta y te dice en el juego cuándo parar y qué neumático poner. También enseña la vida de la goma y cuántas vueltas lleva puesta. El plan se pasa con «Cargar al overlay», en Resumen → Llevarlo al juego: con el juego abierto en el mismo PC, la app lo coge del portapapeles.
 
 ## Instalar o actualizar
 
